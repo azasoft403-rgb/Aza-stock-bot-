@@ -1,0 +1,1 @@
+print("Aza Stock Bot is ready!")
